@@ -1,0 +1,1 @@
+You'll find some examples of using the slack client here.
