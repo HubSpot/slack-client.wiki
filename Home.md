@@ -1,1 +1,1 @@
-Welcome to the slack-client wiki!
+We firmly believe in the power of collaboration, and the importance of sharing quality software with the world. We try and maintain this wiki to showcase the power of Slack (via this client), and to give some examples on how it can be used.
